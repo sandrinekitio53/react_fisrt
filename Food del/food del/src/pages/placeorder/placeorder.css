@@ -1,0 +1,38 @@
+.placecon{
+    display: flex;
+    align-items: start;
+    justify-content: space-evenly;
+    gap: 30px;
+    margin-top: 80px;
+}
+.place1{
+    width: 100%;
+    max-width: max(30%,500px);
+}
+.place1 .ptitle{
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+.place1 label{
+    text-transform: capitalize;
+}
+.place1  input{
+    margin-bottom: 10px;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline-color: orangered;
+    margin-top: 10px;
+    gap: 10px;
+}
+.place1 .name-fields {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+.place2 .cart-total button{
+    margin-top: 30px;
+}

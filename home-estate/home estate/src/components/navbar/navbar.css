@@ -1,0 +1,136 @@
+.navcon{
+    width: 100%;
+    position: relative;
+}
+.navcontainer{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+      cursor: pointer;
+}
+.logo p{
+    font-size: 44px;
+    text-shadow: 3px 8px 10px white;
+}
+.logo img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: contain;
+    border: none;
+}
+.navbar li,.menucon li{
+    list-style: none;
+    text-transform: capitalize;
+    display: inline-block;
+    padding: 13px 0;
+    margin: 0 30px;
+    font-size: 32px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+}
+.menucon{
+    position: fixed;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    top: 0;
+    overflow: hidden;
+    transition: all;
+    visibility: visible;
+}
+.menucon li a{
+    padding: 3px 4px;
+    font-size: 32px;
+}
+.menul {
+        visibility: visible;
+        display: flex;
+        flex-direction: column;
+        align-items: center;justify-content: center;
+        gap: 2px;
+        margin-top: 35px;
+        padding-top: 5px;
+        color: white;
+}
+.navbar li a,.menucon li a{
+      font-weight: bold;
+}
+.navbar li:hover{
+     background: linear-gradient(155deg , hsla(27, 98%, 49%, 0.856),rgba(136, 44, 2, 0.507));   
+     color: white;
+     padding: 15px;
+}
+.navbar li:focus{
+     background: #000;
+     color: rgb(226, 112, 4);
+     outline: none;
+     padding: 15px;
+}
+
+.sign{
+    width: 110px;
+    height: 44px;
+    border: none;
+    border-radius: 8px;
+    text-transform: capitalize;
+    font-size: 18px;
+    cursor: pointer;
+    transition: .5s;
+}
+.menu{
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    object-fit: contain;
+    visibility: hidden;
+    width: 28px;
+    cursor: pointer;
+}
+.crosscont{
+    display: flex;
+    justify-content: end;
+    padding: 8px;
+    cursor: pointer;
+}
+.cross1{
+  border-radius: 6px;
+  align-items: center;
+    width: 50px;
+    margin-top: 20px;
+}
+.fixed{
+    position: fixed;
+    width: 100%;
+    background: darkgoldenrod;
+}
+.hidden{
+    height: 0;
+    width: 0;
+}
+@media(max-width:768px){
+    .navcontainer{
+          font-size: 20px;
+    }
+    .navbar li,.sign{
+        visibility: hidden;
+        display: flex;
+        color: white;
+    }
+    .menu{
+       visibility: visible;
+       width: 40px;
+       cursor: pointer;
+    }
+    .menucon{
+        visibility:visible;
+    }
+}

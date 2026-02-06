@@ -1,0 +1,52 @@
+.testcont{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 80px;
+}
+.testhead{
+    text-align: center;
+    text-transform: capitalize;
+    font-size: 28px;
+}
+.testhead span{
+    text-decoration: underline;
+    text-underline-offset: 4;
+    font-weight: lighter;
+}
+.timg{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 32px;
+}
+.tesimg{
+    align-items: center;
+    text-align: center;
+    padding: 5px;
+    width: 300px;
+    border: 2px solid black;
+    margin: auto;
+        /* box-shadow: 8px 7px 5px goldenrod; */
+    border-radius: 12px;
+}
+.tesimg img{
+    width: 150px;
+    border-radius: 50%;
+    border: none;
+    height: 150px;
+    object-fit: cover;
+}
+.tesimg h2{
+    text-transform: capitalize;
+}
+.tesimg h3{
+    text-transform: capitalize;
+    color: hsla(0, 1%, 17%, 0.726);
+}
+/*  the styling for the star images */
+.rating img{
+    height: 20px;
+    width: 20px;
+}

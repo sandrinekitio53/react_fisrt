@@ -1,0 +1,56 @@
+.Econtainer{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    gap: 5%;
+}
+.Econtainer h2{
+    text-transform: capitalize;
+    font-size: 42px;
+}
+.explorelist{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    text-align: center;
+    margin: 20px 0;
+    overflow-x: scroll;
+}
+.explorelist::-webkit-scrollbar{
+    display: none;
+}
+.explorelist img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+    object-fit: cover;
+    transition: .3s;
+}
+.explorelist p{
+    margin-top: 10px;
+    color:#747474 ;
+    font-size: 32px;
+    cursor: pointer;
+    text-transform: capitalize;
+}
+.Econtainer hr{
+    margin: 10px 0;
+    height: 2px;
+    background: #e2e2e3;
+    border: none;
+}
+.explorelist .actives{
+    border: 5px solid orangered;
+    padding: 2px;
+}
+
+@media(max-width:1050px){
+    .Econtainer .pexplore{
+        font-size: 28px;
+        width: 1000px;
+        text-align: center;
+    }
+}

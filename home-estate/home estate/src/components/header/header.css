@@ -1,0 +1,53 @@
+.hcont{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    align-items: center;
+    margin: auto;
+    overflow: hidden;
+    padding: 6px 8px;
+    width: 100%;
+    background: url(../../assets/1.jpg)no-repeat center/cover;
+}
+.htext{
+    font-size: 52px;
+    color: white;
+    text-align: center;
+    margin: auto;
+}
+.btn{
+    display: flex;
+    align-items:center ;
+    gap: 30px;
+    justify-content: center;
+}
+.btn a{
+    width: 200px;
+    text-transform: capitalize;
+    height: 52px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 15px 6px;
+    text-align: center;
+}
+.btn .b1{
+    background-color: rgba(235, 114, 58, 0.932);
+}
+.btn .b2{
+   border: 2px solid white;
+}
+
+@media(max-width:768px){
+    .hcont{
+        padding: 0 20px;
+    }
+    .htext{
+         font-size: 44px;
+    }
+}
+@media(max-width:908px){
+    .hcont{
+        padding:0 32px;
+    }
+}

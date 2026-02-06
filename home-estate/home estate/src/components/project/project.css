@@ -1,0 +1,80 @@
+.procont{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 80px;
+    overflow: hidden;
+    padding: 0 10%;
+}
+.prohead{
+    text-transform: capitalize;
+    text-align: center;
+    font-size: 28px;
+}
+.prohead span{
+    text-decoration: underline;
+    text-underline-offset: 4;
+    text-decoration: 1;
+    font-weight: lighter;
+}
+.procont .slider{
+    display: flex;
+    justify-content: end;
+}
+.sbtn{
+     display: flex;
+    justify-content: end;
+    background: #ffffff;
+    margin-right: 4px;
+    border: 2px solid hsla(240, 3%, 28%, 0.26);
+    cursor: pointer;
+}
+.slider img{
+    width: 30px;
+}
+.simg{
+    display: flex;
+    padding: 0px;
+    gap: 40px;
+    transition: 500 ease-in-out;
+    transform: 800;
+}
+.proimg{
+    position: relative;
+    display: flex;
+    flex-shrink: 0;
+    margin-top: 10px;
+}
+.proimg img{
+    width: 400px;
+    height: auto;
+margin-bottom: 50px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+.proinfo{
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.proimfo1{
+    display: inline-block;
+    text-transform: capitalize;
+    background-color: white;
+    width: 70%;
+    border-radius: 8px;
+    text-align: center;
+    margin: auto;
+    color: gray;
+    cursor: pointer;
+}
+.proimfo1 p{
+    font-size: 22px;
+}
+@media(max-width:768px){
+
+}

@@ -1,0 +1,22 @@
+.appdownload{
+    margin: auto auto;
+    margin-top: 100px;
+    font-size: 40px;
+    text-align: center;
+    font-weight: 500;
+}
+.downlaoad-platforms img{
+    width: 150px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: .5s;
+}
+.downlaoad-platforms img:hover{
+    transform: scale(1.05);
+}
+.downlaoad-platforms{
+        display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}

@@ -1,0 +1,103 @@
+.hcontainer,.licons{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;    
+}
+.hcontainer{
+    padding: 0 10px;
+}
+.logo{
+    font-size: 60px;
+    text-transform: capitalize;
+    background: linear-gradient( to right, hsla(0, 0%, 0%, 0.726) rgb(255, 72, 0));
+    -webkit-background-clip: text;
+    background-clip: text;
+    /* color: transparent; */
+    /* -webkit-text-fill-color: transparent; */
+}
+.navbar a{
+    list-style: none;
+    text-transform: capitalize;
+    font-size: 32px;
+    display: inline-block;
+    padding: 15px 0;    
+    border-radius: 6px;
+    border: none;
+    margin: 0px 36px;cursor: pointer;
+
+}
+.licons i{
+    font-size: 32px;
+}
+.licons{
+    gap: 35px;
+}
+.signin{
+    width: 102px;
+    height: 42px;
+    border-radius: 20px;
+    background: orangered;
+    color: white;
+    border: none;
+    font-size: 16px;
+    text-transform: capitalize;
+    transition: .3s;
+    cursor: pointer;
+}
+.signin:hover{
+    background: rgb(214, 27, 13);
+}
+.navbar a:hover{
+  color: rgba(0, 0, 0, 0.993);
+  background: orangered;
+   padding: 15px;
+}
+.licons .basdot{
+    position: relative;
+}
+.basdot .dot{
+    position: absolute;
+    min-width: 12px;
+    min-height: 12px;
+    background-color: rgb(241, 72, 11);
+    border-radius: 6px;
+    top: -4px;
+    right: -4px;
+    cursor: pointer;
+}
+
+@media (max-width:1050px) {
+    .hcontainer{
+        font-size: 52px;
+       width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .navbar{
+        gap: 20px;
+        font-size: 20px
+    }
+    .licons{
+        gap: 30px;
+    }
+    .signin{
+        padding: 2px 5px;
+    }
+}
+@media (max-width:750px) {
+    .hcontainer{
+        font-size: 44px;
+        width: 100%;
+    }
+    .navbar{
+        gap: 18px;
+        font-size: 18px;
+    }
+    .licons{
+        gap: 25px;
+    }
+    .signin{
+        padding: 2px 5px;
+    }
+}
